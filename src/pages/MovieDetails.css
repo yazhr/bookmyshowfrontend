@@ -1,0 +1,225 @@
+.movie-details-container {
+  min-height: calc(100vh - 80px);
+}
+
+.movie-banner {
+  background: linear-gradient(to right, #1f1f1f 50%, transparent 100%);
+  color: white;
+  padding: 40px 0;
+}
+
+.movie-banner-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  gap: 40px;
+}
+
+.movie-banner-poster {
+  width: 300px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.movie-banner-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.movie-banner-info h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.movie-meta-info {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.movie-meta-info span {
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 5px 15px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.rating {
+  background-color: #e63946 !important;
+}
+
+.movie-description {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.movie-credits p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.shows-section {
+  margin: 40px 0;
+}
+
+.shows-section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #1f1f1f;
+}
+
+.date-selector {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.date-btn {
+  padding: 12px 20px;
+  border: 2px solid #ddd;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.date-btn:hover {
+  border-color: #e63946;
+}
+
+.date-btn.active {
+  background-color: #e63946;
+  color: white;
+  border-color: #e63946;
+}
+
+.theaters-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.theater-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.theater-info h3 {
+  font-size: 20px;
+  color: #1f1f1f;
+  margin-bottom: 5px;
+}
+
+.theater-info p {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.show-times {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.show-time-btn {
+  padding: 15px 25px;
+  border: 2px solid #28a745;
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  color: #28a745;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  font-weight: 600;
+  min-width: 140px;
+  box-shadow: 0 2px 8px rgba(40, 167, 69, 0.15);
+  text-align: center;
+}
+
+.show-time-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+}
+
+.show-time-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  border-color: #dc3545;
+  color: #dc3545;
+}
+
+.show-time {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.show-price {
+  font-size: 13px;
+  margin: 5px 0;
+  opacity: 0.85;
+}
+
+.show-seats {
+  font-size: 11px;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+.show-seats .available {
+  color: #28a745;
+}
+
+.show-seats .housefull {
+  color: #dc3545;
+  font-weight: 700;
+}
+
+.no-shows {
+  text-align: center;
+  padding: 50px;
+  color: #666;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .movie-banner-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .movie-banner-poster {
+    width: 250px;
+    height: 375px;
+  }
+
+  .movie-banner-info h1 {
+    font-size: 28px;
+  }
+
+  .theater-card {
+    padding: 15px;
+  }
+
+  .show-times {
+    gap: 10px;
+  }
+}
